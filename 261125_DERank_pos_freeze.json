@@ -1,0 +1,37 @@
+{
+  "model": "DERank_pos",
+  "selected": "R4A",
+  "updated": "2026-11-25",
+  "spec": {
+    "kind": "sum",
+    "dest": true,
+    "dest_exp": 0.5,
+    "restart": true,
+    "entropy_pos": true,
+    "edge_local": true
+  },
+  "formula": "theta = deg * E * pi^0.5",
+  "note": "spec은 평가 전에 동결한 R4A(원래 동결 기록 261120_DERank_pos01_dev/final_freeze.json, 2026-11-25 사용자가 삭제)와 같다.",
+  "script_sha256": "ffbeb66da25ee0b5c9481ab7983d9e1c2ead4f501775811b555cd18aa3174a0d",
+  "history": [
+    {
+      "date": "2026-11-25",
+      "change": "입력 경로를 261125_입력으로 변경(모델 계산 코드는 변경 없음)",
+      "previous_script_sha256": "b719f85d2c5f81045e41e0e67df3443ef7ccf0505e989d36a674b498fec6dbe2"
+    },
+    {
+      "date": "2026-11-25",
+      "change": "목적지 가중 제거 개정안(theta = deg * E)을 이전 평가 결과 확인 후 작성·평가",
+      "record": "261125_noDest_기록/"
+    },
+    {
+      "date": "2026-11-25",
+      "change": "개정안을 채택하지 않고 R4A로 복귀(사용자 결정)"
+    },
+    {
+      "date": "2026-11-25",
+      "change": "286행 주석의 괄호 설명 삭제(계산 코드는 변경 없음). 해당 주석만 되돌리면 이전 해시와 일치함을 확인",
+      "previous_script_sha256": "602547cc90a7f6ea629eb72ac25030fd98cd11d0a653ee5c54e422b3ca2bc103"
+    }
+  ]
+}

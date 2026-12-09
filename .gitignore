@@ -1,0 +1,13 @@
+# Downloaded or generated data (not redistributed)
+Inspec_test/
+WWW_test/
+DUC2001_test/
+261125_입력/
+*_test.csv
+*_test_processed.csv
+*_test_processed.xlsx
+*_prepared*.jsonl
+*_preparation.xlsx
+*.tmp.jsonl
+*.xlsx
+__pycache__/
